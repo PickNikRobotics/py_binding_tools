@@ -4,7 +4,7 @@
   <version>2.1.0</version>
   <description>Python binding tools for C++</description>
   <maintainer email="support@picknik.ai">PickNik</maintainer>
-  <license>Proprietary</license>
+  <license>BSD-3-Clause</license>
 
   <url type="website">http://wiki.ros.org/py_binding_tools</url>
 
